@@ -53,8 +53,7 @@ INSERT INTO `items` (`id`, `title`, `description`, `created_at`) VALUES
 --
 -- Indexes for table `items`
 --
-ALTER TABLE `items`
-  ADD PRIMARY KEY (`id`);
+
 
 --
 -- AUTO_INCREMENT for dumped tables
